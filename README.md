@@ -38,8 +38,16 @@ I enjoy exploring how AI can solve real-world problems — from predictive machi
 - 💻 Developing with **Python, SQL, JavaScript, React & modern AI frameworks**
 - 🎓 BSc PCM | Advanced AI Program at IIT Patna
 - 🎯 Focused on becoming an industry-ready **AI Engineer**
+  
+### 📬 Reach Out & Let's Connect
 
----
+I'm always open to discussing AI Engineering, Generative AI, Machine Learning, collaborations, and exciting opportunities.
+
+📧 **Email:** ayushi311209@gmail.com
+
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+<img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 ### 🛠️ Tech Arsenal
 
@@ -307,10 +315,10 @@ A collection of practical experiments and projects exploring machine learning, d
 
 ### 📬 Let's Build Something
 
-<a href="mailto:YOUR_EMAIL_ADDRESS">
+<a href="mailto:ayushi311209@gmail.com">
 <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN_PROFILE_URL">
+<a href="https://www.linkedin.com/in/ayushi-shukla-8503833a7">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/ayushi857-dev">
