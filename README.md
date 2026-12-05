@@ -1,103 +1,80 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6B8DD6&height=180&section=header&text=AYUSHI%20SHUKLA&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20AGENTIC%20AI&descSize=15&descAlignY=60&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Ayushi%20Shukla&fontSize=48&fontColor=fff&fontAlignY=35&animation=fadeIn&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Machine%20Learning&descSize=16&descAlignY=55" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=8B9EFF&center=true&vCenter=true&width=700&lines=AI+Engineering+%7C+Machine+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Intelligent+AI+Applications;Exploring+Agentic+AI+Systems"/>
+<a href="https://github.com/ayushi857-dev">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/ayushi857-dev?tab=repositories">
+<img src="https://img.shields.io/badge/Projects-Explore-6C3EF4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<a href="https://github.com/ayushi857-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" height="32"/></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32"/></a>
-<a href="https://github.com/ayushi857-dev?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-764BA2?style=for-the-badge&logo=github&logoColor=white" height="32"/></a>
+<br/><br/>
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C3EF4&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Applications...;Exploring+Generative+AI+%26+LLMs...;Developing+Machine+Learning+Solutions...;Learning+RAG+%26+Agentic+AI+Systems..." alt="Typing SVG"/>
+</a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+### 🚀 About Me
 
-I'm an aspiring **AI Engineer** passionate about building intelligent applications and solving real-world problems through Artificial Intelligence.
+I'm an aspiring **AI Engineer** currently pursuing **B.Sc. in PCM** and an **Advanced AI Program at IIT Patna**.
 
-Currently pursuing **B.Sc. in PCM** and an **Advanced AI Program at IIT Patna**.
+I enjoy building intelligent applications at the intersection of **Artificial Intelligence, Machine Learning, Generative AI, and Software Development**.
 
-- Exploring AI Engineering, Machine Learning and Generative AI.
-- Working with LLMs, RAG architectures and AI Agents.
-- Building practical AI-powered applications.
-- Interested in scalable and reliable AI systems.
-
-**Focus:** AI Engineering | GenAI | ML | Agentic AI
-
----
-
-## 🛠️ Tech Stack
-
-**AI & Machine Learning**
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI_Engineering-172554?style=for-the-badge&logo=openai&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" height="30"/>
-<img src="https://img.shields.io/badge/Deep_Learning-20232A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" height="30"/>
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/LLMs-20232A?style=for-the-badge&logo=googlegemini&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/RAG-263238?style=for-the-badge&logo=databricks&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/AI_Agents-20232A?style=for-the-badge&logo=probot&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/NLP-334155?style=for-the-badge&logo=spacy&logoColor=white" height="30"/>
-</div>
-
-**Programming Languages**
-
-<div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="30"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="30"/>
-</div>
-
-**Data Science & Libraries**
-
-<div align="center">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge&logo=python&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge&logo=python&logoColor=white" height="30"/>
-</div>
-
-**Frameworks & Development**
-
-<div align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="30"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" height="30"/>
-</div>
-
-**Databases & Tools**
-
-<div align="center">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" height="30"/>
-</div>
-
-**AI Platforms**
-
-<div align="center">
-<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="30"/>
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" height="30"/>
-</div>
+- 🔭 Building AI-powered applications and real-world ML projects
+- 🌱 Exploring LLMs, RAG architectures, AI Agents and Agentic AI
+- 🧠 Strengthening Python, SQL, DSA and Machine Learning fundamentals
+- 💻 Working with modern AI platforms and development technologies
+- 🎯 Aspiring to build reliable, scalable and impactful AI systems
 
 ---
 
-## 💼 Experience
+### 🛠️ Tech Arsenal
+
+**Programming Languages & Development**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,vite,tailwind,nodejs,fastapi,git,github,vscode&perline=9" />
+</p>
+
+**AI, Machine Learning & Data Science**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,mysql,postgres,docker&perline=9" />
+</p>
+
+<p align="left">
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-20232A?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-263238?style=flat-square&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_Agents-6C3EF4?style=flat-square&logo=probot&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SHAP-6A5ACD?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+</p>
+
+**AI Platforms & Assistants**
+
+<p align="left">
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white"/>
+</p>
+
+---
+
+### 💼 Professional Experience
 
 | Organization | Position |
 |:---|:---|
@@ -111,71 +88,187 @@ Currently pursuing **B.Sc. in PCM** and an **Advanced AI Program at IIT Patna**.
 
 ---
 
-## 🚀 Featured Projects
+### 🏆 Featured Projects
 
-**01. DeliverIQ — Intelligent Delivery Prediction**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- LightGBM-based ETA prediction.
-- Feature engineering and model evaluation.
-- SHAP-based model explainability.
-- Interactive Streamlit application.
+#### 🚚 DeliverIQ
 
-**02. Nexora AI — AI Workspace**
+**Intelligent Delivery ETA Prediction**
 
-- AI-powered workspace and multiple AI studios.
-- Authentication and conversation management.
-- Project and workflow management.
+A machine learning application designed to predict delivery times and explain model decisions.
 
-**03. Humanly AI — AI Content Assistant**
+- LightGBM prediction model
+- Feature engineering and evaluation
+- SHAP model explainability
+- Interactive Streamlit dashboard
 
-- AI-powered LinkedIn content generation.
-- Personal writing style workflows.
-- Multiple content creation tools.
+`Python` `LightGBM` `Pandas` `SHAP` `Streamlit`
 
-**04. AI Voice Receptionist**
+</td>
+<td width="50%" valign="top">
 
-- Hindi and English conversation support.
-- Automated clinic receptionist workflows.
-- React and TypeScript interface.
+#### 🤖 Nexora AI
 
-**05. AI Study Mate**
+**Multi-Functional AI Workspace**
 
-- AI-assisted learning workflows.
-- Student-focused interactive application.
+An AI-powered workspace designed to bring intelligent workflows and multiple AI studios together.
+
+- AI-powered workspace
+- Authentication and session persistence
+- Conversation and project management
+- Multiple AI studios
+
+`React` `TypeScript` `Supabase` `Gemini`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### ✍️ Humanly AI
+
+**AI-Powered Content Assistant**
+
+An AI content creation platform focused on professional writing and LinkedIn content workflows.
+
+- AI-powered content generation
+- Personal writing style workflows
+- Multiple content creation tools
+- Professional communication support
+
+`AI` `Kotlin` `Jetpack Compose` `Generative AI`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎙️ AI Voice Receptionist
+
+**Bilingual AI Receptionist**
+
+An AI-powered virtual receptionist built for clinic-style workflows.
+
+- Hindi and English conversation support
+- AI voice receptionist experience
+- Interactive application interface
+- Automated reception workflows
+
+`React` `TypeScript` `Vite` `AI`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 📚 AI Study Mate
+
+**AI-Powered Learning Companion**
+
+An AI study application designed to support learning and productivity.
+
+- AI-assisted study workflows
+- Interactive learning interface
+- Student-focused experience
+
+`React` `TypeScript` `AI`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧠 AI & ML Projects
+
+**Practical Machine Learning Experiments**
+
+Hands-on work with data analysis, predictive modeling and machine learning.
+
+- Python data analysis
+- ML model development
+- Model evaluation
+- Data visualization
+
+`Python` `NumPy` `Pandas` `Scikit-learn`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+### 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ayushi857-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushi857-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushi857-dev&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub Activity Graph"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushi857-dev&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushi857-dev&theme=github_dark" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayushi857-dev&theme=github_dark" />
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ayushi857-dev&theme=github_dark&utcOffset=5.5" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayushi857-dev&theme=github_dark" />
+
+<br/>
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=ayushi857-dev&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayushi857-dev&theme=tokyo-night&hide_border=true&area=true"/>
+
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+### 🐍 Contribution Snake
 
 <div align="center">
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayushi857-dev/ayushi857-dev/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayushi857-dev/ayushi857-dev/output/github-contribution-grid-snake.svg"/>
 <img src="https://raw.githubusercontent.com/ayushi857-dev/ayushi857-dev/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 </picture>
+
 </div>
 
 ---
 
-## 🤝 Connect With Me
+### 📚 Currently Exploring
+
+| Area | Focus |
+|:---|:---|
+| 🤖 AI Engineering | Building practical AI-powered applications |
+| 🧠 Machine Learning | ML algorithms, model evaluation and explainability |
+| ✨ Generative AI | LLMs, prompting and application development |
+| 🔗 RAG & AI Agents | Retrieval pipelines and agentic workflows |
+| 💻 DSA | Problem solving and coding interview preparation |
+| 🏗️ Development | Frontend, backend and application architecture |
+
+---
 
 <div align="center">
-<a href="https://github.com/ayushi857-dev"><img src="https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" height="32"/></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32"/></a>
-<a href="https://github.com/ayushi857-dev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-EXPLORE-764BA2?style=for-the-badge&logo=github&logoColor=white" height="32"/></a>
 
-**Building Intelligent Systems | Learning Every Day | Growing Through Innovation**
+### 📬 Let's Connect
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6B8DD6&height=100&section=footer"/>
+<a href="https://github.com/ayushi857-dev">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/ayushi857-dev?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-My_Projects-6C3EF4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Building Intelligent Systems | Learning Continuously | Growing Through Innovation**
+
+<img src="https://komarev.com/ghpvc/?username=ayushi857-dev&style=flat-square&color=6C3EF4&label=PROFILE+VIEWS"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+
 </div>
