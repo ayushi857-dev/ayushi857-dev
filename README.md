@@ -115,10 +115,10 @@ A machine learning application designed to predict delivery times using data-dri
 
 <br/>
 
-<a href="YOUR_DELIVERIQ_GITHUB_URL">
+<a href="https://github.com/ayushi857-dev/deliveriq">
 <img src="https://img.shields.io/badge/GitHub-View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="YOUR_DELIVERIQ_LIVE_URL">
+<a href="https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/">
 <img src="https://img.shields.io/badge/Live%20Demo-Launch-00A86B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </a>
 
